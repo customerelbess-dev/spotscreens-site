@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Devis — SpotScreens</title>
-<meta name="description" content="Demandez un devis pour diffuser votre publicité sur les 4 écrans SpotScreens à Tunis.">
+<meta name="description" content="Demandez un devis pour diffuser votre publicité sur les écrans SpotScreens à Tunis.">
 <link rel="canonical" href="https://spotscreens.com/devis.html">
 <meta name="theme-color" content="#111111">
 <meta property="og:title" content="Devis — SpotScreens">
@@ -70,9 +70,12 @@
           </select>
         </div>
         <div>
-          <label for="d-ecrans">Écrans</label>
-          <input id="d-ecrans" type="text" name="ecrans" value="4 écrans" readonly tabindex="-1">
-          <p class="form__pill">Votre publicité sera automatiquement diffusée sur notre flotte de 4 écrans.</p>
+          <label for="d-ecrans">Nombre d’écrans</label>
+          <select id="d-ecrans" name="ecrans" required>
+            <option value="">Choisir</option>
+            <option>5 écrans</option>
+            <option>10 écrans</option>
+          </select>
         </div>
         <button class="btn btn--block" type="submit">Envoyer</button>
         <p class="form__note">Nous respectons votre vie privée.</p>
