@@ -905,6 +905,22 @@ body.is-menu-open .menu-btn span:last-child{transform:rotate(-45deg)}
 .about-report h2 span{color:var(--blue)}
 .about-report p{margin-bottom:20px;max-width:40rem}
 .about-report .benefits{margin-bottom:28px;max-width:40rem}
+.seo h2{max-width:28ch}
+.seo__faq{max-width:40rem;margin-bottom:28px;border-top:1px solid var(--line)}
+.seo__faq details{border-bottom:1px solid var(--line)}
+.seo__faq summary{
+  cursor:pointer;
+  padding:16px 0;
+  font-weight:600;
+  color:var(--ink);
+  list-style:none;
+}
+.seo__faq summary::-webkit-details-marker{display:none}
+.seo__faq summary::after{content:"+";float:right;color:var(--blue);font-weight:700}
+.seo__faq details[open] summary::after{content:"−"}
+.seo__faq details p{margin:0 0 16px}
+.seo__faq a{color:var(--blue);text-decoration:underline}
+.about-report .seo__alt{font-size:14px;color:var(--muted);margin-bottom:8px}
 .about-report__sign{
   font-size:clamp(18px,2.2vw,24px);
   font-weight:700;
